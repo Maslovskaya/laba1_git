@@ -1,2 +1,5 @@
-# создаем простую команду для первого коммита
-print("Hello Git")
+import getpass
+
+# get user name
+username = getpass.getuser()
+print(f"Hello {username}")
